@@ -10,22 +10,30 @@ tags:
   - computational thinking
 authors:
   - name: Alexander Goscinski
+    orcid: "0000-0001-8076-215X"
     affiliation: 1
   - name: Taylor J. Baird
+    orcid: "0000-0001-8658-8527"
     affiliation: 2
   - name: Dou Du
+    orcid: "0000-0001-8245-6295"
     affiliation: "2, 3"
   - name: João Prado
     affiliation: 4
   - name: Divya Suman
+    orcid: "0009-0009-1483-8959"
     affiliation: 4
   - name: Tulga-Erdene Sodjargal
+    orcid: "0009-0003-4736-9681"
     affiliation: 4
   - name: Sara Bonella
+    orcid: "0000-0003-4131-2513"
     affiliation: 2
   - name: Giovanni Pizzi
+    orcid: "0000-0002-3583-4377"
     affiliation: "1, 5"
   - name: Michele Ceriotti
+    orcid: "0000-0003-2571-2832"
     affiliation: 4
 affiliations:
  - name: PSI Center for Scientific Computing, Theory and Data, 5232 Villigen PSI, Switzerland
@@ -108,11 +116,6 @@ code, parameters, and results (such as interactive plots) to students,
 while hiding the unnecessary details in the background, thus helping
 them focus first on the core scientific and computational concepts.
 
-![An example of how the coding environment, the parameter panel, and the
-visualization of an interactive exercise widget are defined by the
-teacher (top) and how they are visualized by the corresponding widgets
-(bottom).](fig1.png){#fig:exercise-code width="49%"}
-
 # Computational Experiments
 
 The main use case of `scicode-widgets` is the creation of flexible code
@@ -125,9 +128,16 @@ students can implement the algorithm derived from the provided theory, a
 panel of parameters (purple) where students can manipulate the
 input settings, and a visualization (green) that is generated
 from the code of the students utilizing the settings
-specified in the parameter panel. To provide full flexibility in the
-creation of an exercise, the teacher implements a function (orange box
-in the upper panel of Fig. [1](#fig:exercise-code){reference-type="ref"
+specified in the parameter panel.
+
+![An example of how the coding environment, the parameter panel, and the
+visualization of an interactive exercise widget are defined by the
+teacher (top) and how they are visualized by the corresponding widgets
+(bottom).](fig1.png){#fig:exercise-code width="49%"}
+
+To provide full flexibility in the creation of an exercise, the teacher
+implements a function (orange box in the upper panel of
+Fig. [1](#fig:exercise-code){reference-type="ref"
 reference="fig:exercise-code"}) that defines the logic to process the
 parameters specified in the parameters panel, and to input these as
 arguments to the code supplied by the students, along with functionality
@@ -155,7 +165,7 @@ reference output to the students. For instance, in this example only the
 sum of the values of the function on a specified grid of $x$ values
 (here only composed of three points for illustrative purposes) is
 checked against a reference value.](fig2.png){#fig:check-code
-width="49%"}
+width="60%"}
 
 ## Check solutions
 
@@ -202,7 +212,7 @@ a) to c) the "Run Code" button is pressed, removing the red cues from
 the code input, the parameter panel, and the button (but keeping the blue
 cues, as the checks have not been run yet). From c) to d) the parameter
 $x$ is changed, resulting in a new red cue both on the parameter panel
-and the button.](fig3.png){#fig:cue-system width="50%"}
+and the button.](fig3.png){#fig:cue-system width="100%"}
 
 ## Cues for readability
 
@@ -236,7 +246,7 @@ lines of Python code. Thanks to `scicode-widgets`, this code is hidden
 from students, so that they can instead focus on understanding the core
 concepts of ridge regression and only implement the core functions (in
 this case, they only need to provide the body of the `compute_weights`
-Python function).](fig4.png){#fig:ridge width="50%"}
+Python function).](fig4.png){#fig:ridge width="60%"}
 
 In this section, we showcase the use of `scicode-widgets` for an
 exercise aimed at explaining ridge regression [@bishop] to students. A
@@ -379,7 +389,7 @@ extensively within a unit test framework, using the package
 interactions (e.g., typing on the keyboard or clicking with the mouse)
 via the web browser, and test the graphical output of the application.
 
-# Research impact statement
+# Conclusion
 
 In this work, we presented how an interactive widget application that
 combines a coding environment and visualization can be used to provide
