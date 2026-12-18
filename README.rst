@@ -66,8 +66,10 @@ Citing
 
 If you use `scicode-widgets`, we are grateful if you could cite:
 
-  Alexander Goscinski, Taylor James Baird, Dou Du, João Prado, Divya Suman, Tulga-Erdene Sodjargal, Sara Bonella, Giovanni Pizzi, Michele Ceriotti, `scicode-widgets: Bringing Computational Experiments to the Classroom with Jupyter Widgets <https://arxiv.org/abs/2507.05734>`_, **arXiv:2507.05734** (2025).
+  Goscinski, A., Baird, T. J., Du, D., Prado, J., Suman, D., Sodjargal, T., Bonella, S., Pizzi, G., & Ceriotti, M., *scicode-widgets: Bringing Computational Experiments to the Classroom with Jupyter Widgets*, **Journal of Open Source Education 9**, 326 (2026).
 
+.. image:: https://jose.theoj.org/papers/10.21105/jose.00326/status.svg
+   :target: https://doi.org/10.21105/jose.00326
 Acknowledgements
 ----------------
 
